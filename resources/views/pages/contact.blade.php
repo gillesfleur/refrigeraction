@@ -7,8 +7,14 @@
     <x-slot name="title">Contact - Demande d'Audit - RéfrigérAction</x-slot>
 
     <!-- Hero Section -->
-    <section class="pt-32 pb-20 gradient-hero">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section class="relative pt-32 pb-20 overflow-hidden">
+        <!-- Background Pattern & Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="{{ asset('images/pharma.png') }}" alt="Contact Audit" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-secondary-950/80 backdrop-blur-[2px]"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
             <div class="text-center text-white">
                 <h1 class="text-4xl md:text-5xl font-heading font-bold mb-6">
                     Demandez votre <span class="text-primary-500">Audit Gratuit</span>

@@ -2,9 +2,13 @@
     <x-slot name="title">RéfrigérAction - Optimisation énergétique industrielle</x-slot>
 
     <!-- Hero Section -->
-    <section class="relative min-h-screen flex items-center gradient-hero overflow-hidden">
-        <!-- Background Pattern -->
-        <div class="absolute inset-0 opacity-10">
+        <!-- Background Pattern & Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="{{ asset('images/hero.png') }}" alt="Industrial Refrigeration" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-secondary-950/80 backdrop-blur-[2px]"></div>
+        </div>
+
+        <div class="absolute inset-0 opacity-10 z-10">
             <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
                 <defs>
                     <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
@@ -16,8 +20,8 @@
         </div>
 
         <!-- Floating Elements -->
-        <div class="absolute top-20 right-10 w-72 h-72 bg-primary-500/20 rounded-full blur-3xl"></div>
-        <div class="absolute bottom-20 left-10 w-96 h-96 bg-secondary-400/10 rounded-full blur-3xl"></div>
+        <div class="absolute top-20 right-10 w-72 h-72 bg-primary-500/20 rounded-full blur-3xl z-10"></div>
+        <div class="absolute bottom-20 left-10 w-96 h-96 bg-secondary-400/10 rounded-full blur-3xl z-10"></div>
 
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 pt-40">
             <div class="grid lg:grid-cols-2 gap-12 items-center">
@@ -141,47 +145,75 @@
 
             <div class="grid md:grid-cols-4 gap-8">
                 <!-- Agroalimentaire -->
-                <div class="group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100">
-                    <div class="w-16 h-16 bg-green-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-green-500 transition-colors">
-                        <svg class="w-8 h-8 text-green-600 group-hover:text-white transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
-                        </svg>
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="{{ asset('images/agro.png') }}" alt="Agroalimentaire" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-6">
+                            <div class="w-12 h-12 bg-green-500 rounded-xl flex items-center justify-center backdrop-blur-sm shadow-lg">
+                                <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                                </svg>
+                            </div>
+                        </div>
                     </div>
-                    <h3 class="text-xl font-heading font-bold text-gray-900 mb-3">Agroalimentaire</h3>
-                    <p class="text-gray-600">Chambres froides, process de surgélation, stockage de produits frais</p>
+                    <div class="p-8">
+                        <h3 class="text-xl font-heading font-bold text-gray-900 mb-3">Agroalimentaire</h3>
+                        <p class="text-gray-600">Chambres froides, process de surgélation, stockage de produits frais</p>
+                    </div>
                 </div>
 
                 <!-- Logistique -->
-                <div class="group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100">
-                    <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-500 transition-colors">
-                        <svg class="w-8 h-8 text-blue-600 group-hover:text-white transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
-                        </svg>
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="{{ asset('images/logistique.png') }}" alt="Logistique" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-6">
+                            <div class="w-12 h-12 bg-blue-500 rounded-xl flex items-center justify-center backdrop-blur-sm shadow-lg">
+                                <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+                                </svg>
+                            </div>
+                        </div>
                     </div>
-                    <h3 class="text-xl font-heading font-bold text-gray-900 mb-3">Logistique</h3>
-                    <p class="text-gray-600">Entrepôts frigorifiques, plateformes logistiques, transport sous température dirigée</p>
+                    <div class="p-8">
+                        <h3 class="text-xl font-heading font-bold text-gray-900 mb-3">Logistique</h3>
+                        <p class="text-gray-600">Entrepôts frigorifiques, plateformes logistiques, transport sous température dirigée</p>
+                    </div>
                 </div>
 
                 <!-- Pharma -->
-                <div class="group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100">
-                    <div class="w-16 h-16 bg-purple-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-purple-500 transition-colors">
-                        <svg class="w-8 h-8 text-purple-600 group-hover:text-white transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
-                        </svg>
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="{{ asset('images/pharma.png') }}" alt="Pharmacie" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-6">
+                            <div class="w-12 h-12 bg-purple-500 rounded-xl flex items-center justify-center backdrop-blur-sm shadow-lg">
+                                <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                                </svg>
+                            </div>
+                        </div>
                     </div>
-                    <h3 class="text-xl font-heading font-bold text-gray-900 mb-3">Pharmacie</h3>
-                    <p class="text-gray-600">Laboratoires, stockage de vaccins, salles blanches climatisées</p>
+                    <div class="p-8">
+                        <h3 class="text-xl font-heading font-bold text-gray-900 mb-3">Pharmacie</h3>
+                        <p class="text-gray-600">Laboratoires, stockage de vaccins, salles blanches climatisées</p>
+                    </div>
                 </div>
 
                 <!-- Supermarchés -->
-                <div class="group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100">
-                    <div class="w-16 h-16 bg-orange-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-orange-500 transition-colors">
-                        <svg class="w-8 h-8 text-orange-600 group-hover:text-white transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-                        </svg>
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="{{ asset('images/distribution.png') }}" alt="Grande Distribution" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-6">
+                            <div class="w-12 h-12 bg-orange-500 rounded-xl flex items-center justify-center backdrop-blur-sm shadow-lg">
+                                <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                                </svg>
+                            </div>
+                        </div>
                     </div>
-                    <h3 class="text-xl font-heading font-bold text-gray-900 mb-3">Grande Distribution</h3>
-                    <p class="text-gray-600">Meubles réfrigérés, chambres froides, climatisation de surface</p>
+                    <div class="p-8">
+                        <h3 class="text-xl font-heading font-bold text-gray-900 mb-3">Grande Distribution</h3>
+                        <p class="text-gray-600">Meubles réfrigérés, chambres froides, climatisation de surface</p>
+                    </div>
                 </div>
             </div>
         </div>
@@ -240,52 +272,81 @@
                     </div>
                 </div>
 
-                <!-- Stats Card -->
-                <div class="bg-gradient-to-br from-secondary-900 to-secondary-950 rounded-3xl p-10 text-white shadow-2xl">
-                    <h3 class="text-2xl font-heading font-bold mb-8">Résultats moyens constatés</h3>
-
-                    <div class="space-y-8">
-                        <div>
-                            <div class="flex justify-between items-center mb-2">
-                                <span class="text-gray-300">Réduction consommation</span>
-                                <span class="text-2xl font-bold text-primary-400">-35%</span>
-                            </div>
-                            <div class="w-full bg-white/20 rounded-full h-3">
-                                <div class="bg-gradient-to-r from-primary-400 to-primary-500 h-3 rounded-full" style="width: 35%"></div>
-                            </div>
+                <!-- Stats Card & Image -->
+                <div class="relative">
+                    <div class="absolute -top-10 -right-10 w-64 h-64 bg-primary-500/10 rounded-full blur-3xl"></div>
+                    <div class="relative z-10 bg-gradient-to-br from-secondary-900 to-secondary-950 rounded-3xl p-10 text-white shadow-2xl overflow-hidden">
+                        <!-- Background Image for the card -->
+                        <div class="absolute inset-0 opacity-20 z-0">
+                            <img src="{{ asset('images/technician.png') }}" alt="Technician" class="w-full h-full object-cover">
                         </div>
+                        
+                        <div class="relative z-10">
+                            <h3 class="text-2xl font-heading font-bold mb-8">Résultats moyens constatés</h3>
 
-                        <div>
-                            <div class="flex justify-between items-center mb-2">
-                                <span class="text-gray-300">Chaleur récupérée</span>
-                                <span class="text-2xl font-bold text-green-400">100%</span>
-                            </div>
-                            <div class="w-full bg-white/20 rounded-full h-3">
-                                <div class="bg-gradient-to-r from-green-400 to-green-500 h-3 rounded-full" style="width: 100%"></div>
-                            </div>
-                        </div>
+                            <div class="space-y-8">
+                                <div>
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-gray-300">Réduction consommation</span>
+                                        <span class="text-2xl font-bold text-primary-400">-35%</span>
+                                    </div>
+                                    <div class="w-full bg-white/20 rounded-full h-3">
+                                        <div class="bg-gradient-to-r from-primary-400 to-primary-500 h-3 rounded-full" style="width: 35%"></div>
+                                    </div>
+                                </div>
 
-                        <div>
-                            <div class="flex justify-between items-center mb-2">
-                                <span class="text-gray-300">Amélioration COP</span>
-                                <span class="text-2xl font-bold text-blue-400">+40%</span>
-                            </div>
-                            <div class="w-full bg-white/20 rounded-full h-3">
-                                <div class="bg-gradient-to-r from-blue-400 to-blue-500 h-3 rounded-full" style="width: 40%"></div>
-                            </div>
-                        </div>
-                    </div>
+                                <div>
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-gray-300">Chaleur récupérée</span>
+                                        <span class="text-2xl font-bold text-green-400">100%</span>
+                                    </div>
+                                    <div class="w-full bg-white/20 rounded-full h-3">
+                                        <div class="bg-gradient-to-r from-green-400 to-green-500 h-3 rounded-full" style="width: 100%"></div>
+                                    </div>
+                                </div>
 
-                    <div class="mt-10 pt-8 border-t border-white/20">
-                        <div class="text-center">
-                            <div class="text-4xl font-bold text-primary-400 mb-2">80 000€ - 500 000€</div>
-                            <div class="text-gray-400">d'économies annuelles potentielles</div>
+                                <div>
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-gray-300">Amélioration COP</span>
+                                        <span class="text-2xl font-bold text-blue-400">+40%</span>
+                                    </div>
+                                    <div class="w-full bg-white/20 rounded-full h-3">
+                                        <div class="bg-gradient-to-r from-blue-400 to-blue-500 h-3 rounded-full" style="width: 40%"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-10 pt-8 border-t border-white/20">
+                                <div class="text-center">
+                                    <div class="text-4xl font-bold text-primary-400 mb-2">80 000€ - 500 000€</div>
+                                    <div class="text-gray-400">d'économies annuelles potentielles</div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
+
+    <!-- Galerie Section -->
+    @if(!empty($galleryImages))
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-gray-900">Galerie de nos réalisations</h2>
+                <p class="text-gray-600 mt-3">Images représentatives de notre activité.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                @foreach($galleryImages as $src)
+                    <div class="relative group overflow-hidden rounded-2xl shadow-lg">
+                        <img src="{{ $src }}" alt="RéfrigérAction – réalisation" class="w-full h-48 md:h-56 lg:h-64 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                @endforeach
+            </div>
+        </div>
+    </section>
+    @endif
 
     <!-- CTA Section -->
     <section class="py-20 bg-primary-500">
@@ -306,3 +367,4 @@
     </section>
 
 </x-layouts.app>
+

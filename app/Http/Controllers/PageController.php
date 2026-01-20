@@ -6,6 +6,7 @@ use App\Models\Post;
 use App\Models\Project;
 use App\Models\Service;
 use Illuminate\View\View;
+use Illuminate\Support\Facades\File;
 
 class PageController extends Controller
 {
@@ -19,7 +20,20 @@ class PageController extends Controller
 
         $services = Service::active()->get();
 
-        return view('pages.home', compact('featuredProjects', 'services'));
+        $galleryImages = [];
+        $galleryDir = public_path('images/gallery');
+        if (File::exists($galleryDir)) {
+            $files = File::files($galleryDir);
+            $galleryImages = collect($files)
+                ->filter(fn($file) => in_array(strtolower($file->getExtension()), ['jpg','jpeg','png','webp']))
+                ->sortByDesc(fn($file) => $file->getCTime())
+                ->take(12)
+                ->map(fn($file) => asset('images/gallery/'.$file->getFilename()))
+                ->values()
+                ->all();
+        }
+
+        return view('pages.home', compact('featuredProjects', 'services', 'galleryImages'));
     }
 
     public function expertise(): View
