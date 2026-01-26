@@ -130,10 +130,10 @@
                 Votre projet sera-t-il le prochain ?
             </h2>
             <p class="text-xl text-gray-600 mb-10">
-                Découvrez le potentiel d'économies de vos installations avec un audit gratuit.
+                Découvrez le potentiel d'économies de vos installations avec un audit.
             </p>
             <a href="{{ route('contact') }}" class="btn-primary text-lg px-10 py-4">
-                Demander un Audit Gratuit
+                Demander un Audit
             </a>
         </div>
     </section>

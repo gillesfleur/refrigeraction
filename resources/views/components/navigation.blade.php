@@ -4,9 +4,8 @@
             <!-- Logo -->
             <div class="flex items-center">
                 <a href="{{ route('home') }}" class="flex items-center space-x-2">
-                    <span class="text-2xl font-heading font-bold">
-                        <span class="text-primary-500">Réfrigér</span><span class="text-secondary-500">Action</span>
-                    </span>
+                    <img src="{{ asset('images/10.png') }}" alt="Logo" class="logo-footer" style="height: 50px; width: auto; object-fit: contain;">
+
                 </a>
             </div>
 
@@ -16,7 +15,8 @@
                 <a href="{{ route('expertise') }}" class="text-gray-700 hover:text-primary-500 font-medium transition-colors">Notre Expertise</a>
                 <a href="{{ route('offres') }}" class="text-gray-700 hover:text-primary-500 font-medium transition-colors">Nos Offres</a>
                 <a href="{{ route('realisations') }}" class="text-gray-700 hover:text-primary-500 font-medium transition-colors">Réalisations</a>
-                <a href="{{ route('contact') }}" class="btn-primary">
+                <a href="{{ route('contact') }}" class="text-gray-700 hover:text-primary-500 font-medium transition-colors">Contact</a>
+                <a href="https://example.com/devis" target="_blank" rel="noopener noreferrer" class="btn-primary">
                     Demander un Audit
                 </a>
             </div>
@@ -40,7 +40,8 @@
             <a href="{{ route('expertise') }}" class="block text-gray-700 hover:text-primary-500 font-medium">Notre Expertise</a>
             <a href="{{ route('offres') }}" class="block text-gray-700 hover:text-primary-500 font-medium">Nos Offres</a>
             <a href="{{ route('realisations') }}" class="block text-gray-700 hover:text-primary-500 font-medium">Réalisations</a>
-            <a href="{{ route('contact') }}" class="block btn-primary text-center">Demander un Audit</a>
+            <a href="{{ route('contact') }}" class="block text-gray-700 hover:text-primary-500 font-medium">Contact</a>
+            <a href="https://example.com/devis" target="_blank" rel="noopener noreferrer" class="block btn-primary text-center">Demander un Audit</a>
         </div>
     </div>
 </nav>

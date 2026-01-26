@@ -162,6 +162,79 @@
         </div>
     </section>
 
+    <!-- ADN Section -->
+    <section class="py-24 bg-secondary-900 overflow-hidden relative">
+        <!-- Background decorative elements -->
+        <div class="absolute top-0 right-0 -mt-20 -mr-20 w-96 h-96 bg-primary-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -mb-20 -ml-20 w-96 h-96 bg-secondary-400/10 rounded-full blur-3xl"></div>
+        <!-- je veux rajouter une padding en haut et en bas -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" style="padding-top: 25px;padding-bottom: 25px;">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold text-white mb-8">
+                        Notre <span class="text-secondary-400">ADN</span> : L'excellence au service de votre performance
+                    </h2>
+                    <p class="text-xl text-gray-300 mb-10 leading-relaxed">
+                        Chez RéfrigérAction, nous ne nous contentons pas de maintenir des températures. Nous fusionnons l'expertise frigorifique traditionnelle avec les technologies numériques de pointe pour créer un froid intelligent, durable et rentable.
+                    </p>
+                    
+                    <div class="grid sm:grid-cols-1 md:grid-cols-3 gap-6">
+                        <!-- Innovation -->
+                        <div class="group bg-white/5 backdrop-blur-sm border border-white/10 p-6 rounded-2xl hover:bg-white/10 transition-all duration-300 hover:-translate-y-1">
+                            <div class="w-12 h-12 bg-secondary-400/20 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                                <svg class="w-6 h-6 text-secondary-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                                </svg>
+                            </div>
+                            <h4 class="text-white font-bold text-lg mb-2">Innovation</h4>
+                            <p class="text-gray-400 text-sm leading-relaxed">
+                                Toujours à la pointe des technologies IoT et IA pour un froid interconnecté.
+                            </p>
+                        </div>
+
+                        <!-- Expertise -->
+                        <div class="group bg-white/5 backdrop-blur-sm border border-white/10 p-6 rounded-2xl hover:bg-white/10 transition-all duration-300 hover:-translate-y-1">
+                            <div class="w-12 h-12 bg-secondary-400/20 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                                <svg class="w-6 h-6 text-secondary-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                                </svg>
+                            </div>
+                            <h4 class="text-white font-bold text-lg mb-2">Expertise</h4>
+                            <p class="text-gray-400 text-sm leading-relaxed">
+                                20 ans d'expérience au cœur des problématiques du froid industriel.
+                            </p>
+                        </div>
+
+                        <!-- Résultats -->
+                        <div class="group bg-white/5 backdrop-blur-sm border border-white/10 p-6 rounded-2xl hover:bg-white/10 transition-all duration-300 hover:-translate-y-1">
+                            <div class="w-12 h-12 bg-secondary-400/20 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                                <svg class="w-6 h-6 text-secondary-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                                </svg>
+                            </div>
+                            <h4 class="text-white font-bold text-lg mb-2">Résultats</h4>
+                            <p class="text-gray-400 text-sm leading-relaxed">
+                                Des économies d'énergie garanties, mesurables et contractuelles.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl p-8 md:p-12 shadow-2xl">
+                        <div class="flex items-center space-x-4 mb-8">
+                            <div class="w-12 h-1 bg-secondary-400"></div>
+                            <span class="text-white font-semibold uppercase tracking-widest text-sm">Notre Mission</span>
+                        </div>
+                        <blockquote class="text-2xl md:text-3xl font-heading italic text-white leading-tight">
+                            "Transformer chaque calorie perdue en opportunité de croissance pour nos clients, tout en réduisant l'empreinte environnementale de l'industrie."
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Process Section -->
     <section class="py-20 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -209,10 +282,10 @@
                 Découvrez le potentiel d'économies de vos installations
             </h2>
             <p class="text-xl text-gray-300 mb-10">
-                Nos experts analysent gratuitement votre installation et vous présentent les opportunités d'optimisation.
+                Nos experts analysent votre installation et vous présentent les opportunités d'optimisation.
             </p>
             <a href="{{ route('contact') }}" class="btn-primary text-lg px-10 py-4">
-                Demander un Audit Gratuit
+                Demander un Audit
             </a>
         </div>
     </section>

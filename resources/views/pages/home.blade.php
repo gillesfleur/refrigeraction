@@ -60,7 +60,7 @@
                     <!-- CTA Buttons -->
                     <div class="flex flex-col sm:flex-row gap-4">
                         <a href="{{ route('contact') }}" class="btn-primary text-center text-lg px-8 py-4">
-                            Demander un Audit Gratuit
+                            Demander un Audit
                         </a>
                         <a href="{{ route('realisations') }}" class="btn-outline-secondary text-center text-lg px-8 py-4 border-white/30 text-white hover:bg-white hover:text-secondary-900">
                             Voir nos Réalisations
@@ -294,10 +294,10 @@
                 Prêt à transformer vos coûts énergétiques en économies ?
             </h2>
             <p class="text-xl text-white/90 mb-10 max-w-2xl mx-auto">
-                Demandez votre audit gratuit et découvrez le potentiel d'économies de vos installations.
+                Demandez votre audit et découvrez le potentiel d'économies de vos installations.
             </p>
             <a href="{{ route('contact') }}" class="inline-flex items-center bg-white text-primary-500 font-semibold py-4 px-10 rounded-lg hover:bg-gray-100 transition-all duration-300 shadow-lg hover:shadow-xl text-lg">
-                Demander un Audit Gratuit
+                Demander un Audit
                 <svg class="ml-2 w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>

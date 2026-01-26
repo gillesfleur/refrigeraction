@@ -4,17 +4,17 @@
 @endphp
 
 <x-layouts.app>
-    <x-slot name="title">Contact - Demande d'Audit - RéfrigérAction</x-slot>
+    <x-slot name="title">Contact - RéfrigérAction</x-slot>
 
     <!-- Hero Section -->
     <section class="pt-32 pb-20 gradient-hero">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center text-white">
                 <h1 class="text-4xl md:text-5xl font-heading font-bold mb-6">
-                    Demandez votre <span class="text-primary-500">Audit Gratuit</span>
+                    Contactez-<span class="text-primary-500">nous</span>
                 </h1>
                 <p class="text-xl text-gray-300 max-w-3xl mx-auto">
-                    Nos experts analysent votre installation et identifient vos opportunités d'économies.
+                    Une question ? Un projet ? Notre équipe est à votre écoute pour vous accompagner.
                 </p>
             </div>
         </div>
@@ -82,7 +82,7 @@
                                     <svg class="w-5 h-5 text-green-500 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
                                     </svg>
-                                    Audit gratuit et sans engagement
+                                    Expertise sur mesure
                                 </li>
                                 <li class="flex items-center text-gray-600">
                                     <svg class="w-5 h-5 text-green-500 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -94,7 +94,7 @@
                                     <svg class="w-5 h-5 text-green-500 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
                                     </svg>
-                                    Estimation des économies potentielles
+                                    Estimation des économies d'énergie
                                 </li>
                             </ul>
                         </div>
@@ -104,7 +104,7 @@
                 <!-- Contact Form -->
                 <div class="lg:col-span-2">
                     <div class="bg-white rounded-2xl shadow-xl p-8">
-                        <h3 class="text-xl font-heading font-bold text-gray-900 mb-6">Formulaire de contact</h3>
+                        <h3 class="text-xl font-heading font-bold text-gray-900 mb-6">Envoyez-nous un message</h3>
 
                         @if(session('success'))
                         <div class="bg-green-50 border border-green-200 rounded-xl p-4 mb-6">
@@ -151,14 +151,6 @@
                                 </div>
 
                                 <div>
-                                    <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Téléphone</label>
-                                    <input type="tel" id="phone" name="phone" value="{{ old('phone') }}"
-                                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-colors">
-                                </div>
-                            </div>
-
-                            <div class="grid md:grid-cols-2 gap-6">
-                                <div>
                                     <label for="industry" class="block text-sm font-medium text-gray-700 mb-2">Secteur d'activité</label>
                                     <select id="industry" name="industry"
                                         class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-colors">
@@ -168,12 +160,12 @@
                                         @endforeach
                                     </select>
                                 </div>
+                            </div>
 
-                                <div>
-                                    <label for="surface_area" class="block text-sm font-medium text-gray-700 mb-2">Surface frigorifique (m²)</label>
-                                    <input type="number" id="surface_area" name="surface_area" value="{{ old('surface_area') }}" min="0"
-                                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-colors">
-                                </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Téléphone</label>
+                                <input type="tel" id="phone" name="phone" value="{{ old('phone') }}"
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-colors">
                             </div>
 
                             <div>
